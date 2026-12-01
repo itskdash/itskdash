@@ -43,7 +43,7 @@ CMD   ["become", "Cloud & DevOps Engineer"]
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,java,cpp,js,html,css,django,mysql,azure,docker,linux,git,github,visualstudio&theme=dark&perline=7" alt="Tech stack"/>
+<img src="https://skillicons.dev/icons?i=python,java,cpp,js,html,css,postgre,mysql,azure,docker,linux,git,github,visualstudio&theme=dark&perline=7" alt="Tech stack"/>
 
 </div>
 

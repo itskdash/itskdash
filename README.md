@@ -24,18 +24,11 @@
 
 ## profile.Dockerfile
 
-```dockerfile
-FROM  it-student:latest
+<div align="center">
 
-LABEL name="Bilal Mohamed"
-LABEL username="itskdash"
-LABEL location="Cairo, Egypt"
+<img width="100%" src="https://raw.githubusercontent.com/itskdash/itskdash/main/assets/dockerfile.svg" alt="profile.Dockerfile"/>
 
-ENV   FOCUS="Cloud Engineering & DevOps"
-ENV   LEARNING="Linux, Networking, Docker, Azure, CI/CD"
-
-CMD   ["become", "Cloud & DevOps Engineer"]
-```
+</div>
 
 <br/>
 

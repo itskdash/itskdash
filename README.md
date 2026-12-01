@@ -1,101 +1,124 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:003B18,100:00FF66&height=220&section=header&text=ITSKDASH&fontSize=65&fontColor=00FF66&fontAlignY=38&desc=THINK%20%7C%20CODE%20%7C%20CREATE&descSize=17&descAlignY=60" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,50:003B18,100:00FF41&height=260&section=header&text=ITSKDASH&fontSize=80&fontColor=00FF41&fontAlignY=42&desc=Think%20%E2%80%A2%20Code%20%E2%80%A2%20Create&descSize=20&descColor=C9D1D9&descAlignY=64&animation=fadeIn" alt="ITSKDASH banner"/>
 
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=900&color=00FF41&center=true&vCenter=true&width=700&lines=IT+Student;Aspiring+Cloud+Engineer;Aspiring+DevOps+Engineer;Learning+Linux+and+Cloud+Infrastructure;Build.+Automate.+Deploy." alt="Animated introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=800&color=00FF41&center=true&vCenter=true&width=720&height=50&lines=%24+whoami+%E2%86%92+IT+Student+%F0%9F%8E%93;%24+goal+%E2%86%92+Cloud+%26+DevOps+Engineer+%E2%98%81%EF%B8%8F;%24+learning+%E2%86%92+Linux+%7C+Docker+%7C+Azure+%7C+CI%2FCD;%24+mantra+%E2%86%92+Build.+Automate.+Deploy." alt="Typing animation"/>
 
 <br/>
 
-<a href="https://github.com/itskdash">
-<img src="https://img.shields.io/badge/GitHub-itskdash-00FF41?style=for-the-badge&logo=github&logoColor=black" alt="GitHub"/>
-</a>
-<a href="https://github.com/itskdash?tab=repositories">
-<img src="https://img.shields.io/badge/Projects-Explore-111111?style=for-the-badge&logo=github&logoColor=00FF41" alt="Projects"/>
-</a>
-<a href="mailto:bmohamed.it@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact_Me-003300?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-<a href="https://www.linkedin.com/in/bilal-mohamed-091253363/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
+<a href="https://github.com/itskdash"><img src="https://img.shields.io/badge/GitHub-itskdash-00FF41?style=for-the-badge&logo=github&logoColor=black" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/bilal-mohamed-091253363/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:bmohamed.it@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-003B18?style=for-the-badge&logo=gmail&logoColor=00FF41" alt="Email"/></a>
+<img src="https://komarev.com/ghpvc/?username=itskdash&label=Profile+Views&color=00FF41&style=for-the-badge&labelColor=0D0D0D" alt="Profile views"/>
 
 </div>
 
----
+<br/>
 
-## > whoami
+## `~/about`
 
-IT student passionate about technology, cloud computing, and modern IT infrastructure.
+```bash
+itskdash@cairo:~$ cat about.txt
 
-Currently developing my skills in **Cloud Engineering and DevOps**, with an interest in Linux, networking, automation, and deploying reliable systems.
+  Name        : itskdash
+  Role        : IT Student
+  Location    : Cairo, Egypt 🇪🇬
+  Focus       : Cloud Engineering · DevOps · Linux · Networking
+  Mindset     : Learn it → Build it → Automate it → Deploy it
+  Status      : 🟢 Learning every day, shipping small projects
+```
 
-My goal is to turn what I learn into practical projects and grow into a Cloud & DevOps Engineer.
+> I turn what I learn into practical projects, with the goal of growing into a **Cloud & DevOps Engineer**.
 
-## > tech_stack
+<br/>
+
+## `~/tech_stack`
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,java,cpp,js,html,css,django,mysql,azure,docker,linux,git,github,visualstudio&theme=dark&perline=7" alt="Technology stack"/>
+| | |
+|:--|:--|
+| **Languages** | <img src="https://skillicons.dev/icons?i=python,java,cpp,js&theme=dark" alt="Languages"/> |
+| **Web** | <img src="https://skillicons.dev/icons?i=html,css,django&theme=dark" alt="Web"/> |
+| **Database** | <img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="Database"/> |
+| **Cloud & DevOps** | <img src="https://skillicons.dev/icons?i=azure,docker,linux,git,github&theme=dark" alt="Cloud and DevOps"/> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=vscode&theme=dark" alt="Tools"/> |
 
 </div>
 
-## > areas_of_interest
+<br/>
+
+## `~/roadmap`
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/CLOUD_COMPUTING-003300?style=for-the-badge&logo=icloud&logoColor=00FF41" alt="Cloud Computing"/>
-<img src="https://img.shields.io/badge/DEVOPS-111111?style=for-the-badge&logo=githubactions&logoColor=00FF41" alt="DevOps"/>
-<img src="https://img.shields.io/badge/LINUX-003300?style=for-the-badge&logo=linux&logoColor=00FF41" alt="Linux"/>
-<img src="https://img.shields.io/badge/NETWORKING-111111?style=for-the-badge&logo=cisco&logoColor=00FF41" alt="Networking"/>
-<img src="https://img.shields.io/badge/AUTOMATION-003300?style=for-the-badge&logo=githubactions&logoColor=00FF41" alt="Automation"/>
-<img src="https://img.shields.io/badge/DOCKER-111111?style=for-the-badge&logo=docker&logoColor=00FF41" alt="Docker"/>
-<img src="https://img.shields.io/badge/CI%2FCD-003300?style=for-the-badge&logo=githubactions&logoColor=00FF41" alt="CI/CD"/>
+| Track | Focus | Status |
+|:--|:--|:--|
+| 🐧 **Linux** | Command line, permissions, services, scripting | ![](https://img.shields.io/badge/IN_PROGRESS-00FF41?style=flat-square&labelColor=0D0D0D) |
+| 🌐 **Networking** | TCP/IP, DNS, routing, troubleshooting | ![](https://img.shields.io/badge/IN_PROGRESS-00FF41?style=flat-square&labelColor=0D0D0D) |
+| 🐳 **Docker** | Images, containers, Compose | ![](https://img.shields.io/badge/IN_PROGRESS-00FF41?style=flat-square&labelColor=0D0D0D) |
+| ☁️ **Azure** | Core cloud services & infrastructure | ![](https://img.shields.io/badge/IN_PROGRESS-00FF41?style=flat-square&labelColor=0D0D0D) |
+| ⚙️ **CI/CD** | GitHub Actions, automated pipelines | ![](https://img.shields.io/badge/NEXT-003B18?style=flat-square&labelColor=0D0D0D) |
+| 🏗️ **IaC** | Infrastructure as Code | ![](https://img.shields.io/badge/NEXT-003B18?style=flat-square&labelColor=0D0D0D) |
 
 </div>
 
-## > featured_projects
+<br/>
+
+## `~/github_stats`
 
 <div align="center">
 
-<a href="https://github.com/itskdash?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE-ALL_REPOSITORIES-00FF41?style=for-the-badge&logo=github&logoColor=black" alt="Explore repositories"/>
-</a>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=itskdash&show_icons=true&hide_border=false&border_color=003B18&bg_color=050505&title_color=00FF41&icon_color=00FF41&text_color=C9D1D9&ring_color=00FF41&count_private=true" alt="GitHub stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itskdash&layout=compact&hide_border=false&border_color=003B18&bg_color=050505&title_color=00FF41&text_color=C9D1D9" alt="Top languages"/>
 
-<a href="https://github.com/itskdash?tab=repositories&type=source">
-<img src="https://img.shields.io/badge/BROWSE-SOURCE_CODE-111111?style=for-the-badge&logo=github&logoColor=00FF41" alt="Browse source code"/>
-</a>
+<img src="https://streak-stats.demolab.com?user=itskdash&hide_border=false&border=003B18&background=050505&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" alt="GitHub streak"/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=itskdash&bg_color=050505&color=00FF41&line=00FF41&point=FFFFFF&area=true&area_color=00FF41&hide_border=true&radius=8" alt="Contribution graph"/>
 
 </div>
 
-Explore my repositories to discover my projects, experiments, and progress in software development and IT.
+<br/>
 
-## > connect_with_me
+## `~/projects`
 
 <div align="center">
 
-<a href="mailto:bmohamed.it@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-CONTACT_ME-00FF41?style=for-the-badge&logo=gmail&logoColor=black" alt="Email"/>
-</a>
-<a href="https://www.linkedin.com/in/bilal-mohamed-091253363/">
-<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
+<a href="https://github.com/itskdash?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-ALL_REPOSITORIES-00FF41?style=for-the-badge&logo=github&logoColor=black" alt="All repositories"/></a>
+<a href="https://github.com/itskdash?tab=repositories&type=source"><img src="https://img.shields.io/badge/BROWSE-SOURCE_CODE-0D0D0D?style=for-the-badge&logo=github&logoColor=00FF41" alt="Source code"/></a>
+
+</div>
+
+My repositories hold my projects, experiments, and progress in software development and IT, updated as I learn.
+
+<br/>
+
+## `~/contact`
+
+```bash
+itskdash@cairo:~$ ./connect.sh
+
+  📧  bmohamed.it@gmail.com
+  💼  linkedin.com/in/bilal-mohamed-091253363
+  🐙  github.com/itskdash
+```
+
+<div align="center">
+
+<a href="mailto:bmohamed.it@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT_ME-00FF41?style=for-the-badge&logo=gmail&logoColor=black" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/bilal-mohamed-091253363/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/LOCATION-CAIRO%2C_EGYPT-003300?style=flat-square" alt="Cairo, Egypt"/>
+<img src="https://img.shields.io/badge/CAIRO-EGYPT-003B18?style=flat-square&logo=googlemaps&logoColor=00FF41" alt="Cairo, Egypt"/>
 
-</div>
+<br/>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,50:003B18,100:000000&height=120&section=footer" alt="Footer"/>
 
-<div align="center">
+`01000010 01110101 01101001 01101100 01100100`
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,50:003300,100:000000&height=100&section=footer" alt="Footer"/>
-
-01001000 01000001 01000011 01001011
-
-**Build something awesome.**
+**Build something awesome.** ⚡
 
 <sub>Thanks for visiting my profile.</sub>
 

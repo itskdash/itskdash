@@ -1,8 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=slice&color=0:2D0A4E,50:C026D3,100:FB923C&height=280&section=header&text=ITSKDASH&fontSize=80&fontColor=FFFFFF&fontAlignY=45&desc=%E2%98%81%EF%B8%8F%20Cloud%20%20%C2%B7%20%20%E2%9A%99%EF%B8%8F%20DevOps%20%20%C2%B7%20%20%F0%9F%90%A7%20Linux&descSize=22&descColor=FFFFFF&descAlignY=68" alt="header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=slice&color=0:2D0A4E,50:C026D3,100:FB923C&height=280&section=header&text=ITSKDASH&fontSize=80&fontColor=FFFFFF&fontAlignY=45&desc=Cloud%20%20%C2%B7%20%20DevOps%20%20%C2%B7%20%20Linux&descSize=22&descColor=FFFFFF&descAlignY=68" alt="header"/>
 
-### `Bilal Mohamed` &nbsp;//&nbsp; IT Student &nbsp;//&nbsp; Cairo, Egypt 🇪🇬
+### `Bilal Mohamed` &nbsp;//&nbsp; IT Student &nbsp;//&nbsp; Cairo, Egypt
 
 <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=20&duration=3200&pause=900&color=F0ABFC&center=true&vCenter=true&width=640&lines=%24+docker+build+-t+my-future+.;%24+az+login+--goal+cloud-engineer;%24+git+push+origin+devops;Build.+Automate.+Deploy." alt="typing"/>
 
@@ -16,13 +16,13 @@
 
 <br/>
 
-## 🌆 &nbsp;Who Am I
+## Who Am I
 
 > I'm an IT student passionate about technology, cloud computing, and modern IT infrastructure. I'm building my skills in **Cloud Engineering** and **DevOps**, and I turn what I learn into practical projects.
 
 <br/>
 
-## 📄 &nbsp;profile.Dockerfile
+## profile.Dockerfile
 
 ```dockerfile
 FROM  it-student:latest
@@ -39,7 +39,7 @@ CMD   ["become", "Cloud & DevOps Engineer"]
 
 <br/>
 
-## 🔧 &nbsp;Tech Stack
+## Tech Stack
 
 <div align="center">
 
@@ -49,11 +49,11 @@ CMD   ["become", "Cloud & DevOps Engineer"]
 
 <br/>
 
-## 🚦 &nbsp;My Learning Pipeline
+## My Learning Pipeline
 
 ```mermaid
 flowchart LR
-    A["🐧 Linux<br/>& CLI"]:::progress --> B["🌐 Networking<br/>Fundamentals"]:::progress --> C["🐳 Docker<br/>& Containers"]:::next --> D["☁️ Azure<br/>Cloud"]:::next --> E["🔁 CI/CD &<br/>Automation"]:::planned --> F["🎯 Cloud & DevOps<br/>Engineer"]:::goal
+    A["Linux<br/>& CLI"]:::progress --> B["Networking<br/>Fundamentals"]:::progress --> C["Docker<br/>& Containers"]:::next --> D["Azure<br/>Cloud"]:::next --> E["CI/CD &<br/>Automation"]:::planned --> F["Cloud & DevOps<br/>Engineer"]:::goal
 
     classDef progress fill:#C026D3,stroke:#F0ABFC,color:#fff,stroke-width:2px
     classDef next fill:#FB923C,stroke:#FED7AA,color:#1a1a1a,stroke-width:2px
@@ -63,15 +63,15 @@ flowchart LR
 
 <div align="center">
 
-![](https://img.shields.io/badge/●-In_Progress-C026D3?style=flat-square)
-![](https://img.shields.io/badge/●-Next-FB923C?style=flat-square)
-![](https://img.shields.io/badge/●-Planned-3B3B4F?style=flat-square)
+![](https://img.shields.io/badge/Status-In_Progress-C026D3?style=flat-square)
+![](https://img.shields.io/badge/Status-Next-FB923C?style=flat-square)
+![](https://img.shields.io/badge/Status-Planned-3B3B4F?style=flat-square)
 
 </div>
 
 <br/>
 
-## 🚀 &nbsp;Projects
+## Projects
 
 <div align="center">
 
@@ -81,7 +81,7 @@ flowchart LR
 
 <br/>
 
-## 📡 &nbsp;Contact
+## Contact
 
 <div align="center">
 
